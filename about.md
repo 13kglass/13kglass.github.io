@@ -6,7 +6,7 @@ permalink: /about/
 <div class="prose" markdown="1">
 # About Me
 
-[2-4 sentences about your background, your environmental engineering work and what draws you to GIS and spatial design.]
+I'm currently a staff engineer working in environmental remediation. Working in this field, we use geographic information system (GIS) frequently for field work and creating figures to represent the data collected in the field. The uses for GIS are endless and a huge part of the work I do, which is what drew me in to learn more!
 
-**Core skills:** [e.g., ArcGIS Pro, ArcGIS Online, Field Maps, geoprocessing, cartographic design, data management]
+**Core skills:** Environmental sampling, Field Maps, ArcGIS Pro
 </div>

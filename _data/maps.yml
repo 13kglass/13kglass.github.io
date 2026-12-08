@@ -7,10 +7,10 @@
 # ------------------------------------------------------------------
 
 - id: map-1
-  title: "[Map 1 Title]"
+  title: "Pennsylvania Election Map by County"
   image: /assets/maps/map1.png
-  alt: "[Short description of what the map shows, for accessibility]"
-  caption: "[Data sources: e.g., NJDEP, US Census, Esri basemap · Year]"
+  alt: "The map shows election data by county based on percentage of democratic or republican votes."
+  caption: "Election data obtained from PA Counties Votiting Information."
   link: ""          # optional: link to an interactive version (ArcGIS Online, StoryMap)
   story: >-
     [Sentence 1 — Setting: where and what the project was.]
@@ -27,9 +27,9 @@
       detail: "[What you did with it]"
 
 - id: map-2
-  title: "[Map 2 Title]"
+  title: "High Risk Tap Water Flint, Michigan"
   image: /assets/maps/map2.png
-  alt: "[Short description of what the map shows]"
+  alt: "The map shows high risk drinking water in Flint, Michigan. High risk areas include areas within 0.3 miles of a Toxic Release Inventory Facility with water pollution over 10,000 tons, within 0.2 miles of water service lines made of lead, or within 0.2 miles of a river."
   caption: "[Data sources · Year]"
   link: ""
   story: >-
@@ -44,10 +44,10 @@
       detail: "[What you did with it]"
 
 - id: map-3
-  title: "[Map 3 Title]"
+  title: "Supervisoral Districts in the Bottom 50% of Income Per Capita"
   image: /assets/maps/map3.png
-  alt: "[Short description of what the map shows]"
-  caption: "[Data sources · Year]"
+  alt: "This map shows the supervisoral districts in the bottom 50% of income per capita that contain schools located in the city of Los Angeles that are wihtin 0.5 kilometers of a methane producing landfill."
+  caption: "Data was provided by the city of Los Angeles."
   link: ""
   story: >-
     [Sentence 1 — Setting.] [Sentence 2 — Problem.] [Sentence 3 — Approach.]

@@ -1,0 +1,19 @@
+title: Kaitlin Glass | Portfolio
+description: Professional Portfolio Showcasing Mapping and Spatial Design
+author: Kaitlin Glass
+url: "https://YOUR-USERNAME.github.io"   # replace YOUR-USERNAME with your GitHub username
+baseurl: ""                              # use "/repo-name" if your repo is NOT named YOUR-USERNAME.github.io
+
+plugins:
+  - jekyll-seo-tag
+
+# Top navigation (shown on every page)
+nav:
+  - title: Home
+    url: /
+  - title: Projects
+    url: /projects/
+  - title: About
+    url: /about/
+  - title: Contact
+    url: /contact/

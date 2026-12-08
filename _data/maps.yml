@@ -1,0 +1,61 @@
+# ------------------------------------------------------------------
+# YOUR 3 BEST MAPS — edit only this file to update the Projects page.
+# 1) Upload each map image to assets/maps/ (PNG or JPG, ~2000px wide).
+# 2) Replace every [bracketed placeholder] below.
+# Story = 4-6 sentences: setting -> problem -> what you mapped/analyzed
+#         -> what the map revealed -> who used it / what it changed.
+# ------------------------------------------------------------------
+
+- id: map-1
+  title: "[Map 1 Title]"
+  image: /assets/maps/map1.png
+  alt: "[Short description of what the map shows, for accessibility]"
+  caption: "[Data sources: e.g., NJDEP, US Census, Esri basemap · Year]"
+  link: ""          # optional: link to an interactive version (ArcGIS Online, StoryMap)
+  story: >-
+    [Sentence 1 — Setting: where and what the project was.]
+    [Sentence 2 — Problem: the question or decision that needed answering.]
+    [Sentence 3 — Approach: the data you brought together and how you analyzed it.]
+    [Sentence 4 — Finding: what the map revealed.]
+    [Sentence 5 — Impact: how it was used, and whether it solved or partially solved the problem.]
+  tools:
+    - name: "[Tool, e.g., ArcGIS Pro]"
+      detail: "[What you did with it, e.g., buffer and overlay analysis]"
+    - name: "[Tool or skill]"
+      detail: "[What you did with it]"
+    - name: "[Tool or skill]"
+      detail: "[What you did with it]"
+
+- id: map-2
+  title: "[Map 2 Title]"
+  image: /assets/maps/map2.png
+  alt: "[Short description of what the map shows]"
+  caption: "[Data sources · Year]"
+  link: ""
+  story: >-
+    [Sentence 1 — Setting.] [Sentence 2 — Problem.] [Sentence 3 — Approach.]
+    [Sentence 4 — Finding.] [Sentence 5 — Impact.]
+  tools:
+    - name: "[Tool or skill]"
+      detail: "[What you did with it]"
+    - name: "[Tool or skill]"
+      detail: "[What you did with it]"
+    - name: "[Tool or skill]"
+      detail: "[What you did with it]"
+
+- id: map-3
+  title: "[Map 3 Title]"
+  image: /assets/maps/map3.png
+  alt: "[Short description of what the map shows]"
+  caption: "[Data sources · Year]"
+  link: ""
+  story: >-
+    [Sentence 1 — Setting.] [Sentence 2 — Problem.] [Sentence 3 — Approach.]
+    [Sentence 4 — Finding.] [Sentence 5 — Impact.]
+  tools:
+    - name: "[Tool or skill]"
+      detail: "[What you did with it]"
+    - name: "[Tool or skill]"
+      detail: "[What you did with it]"
+    - name: "[Tool or skill]"
+      detail: "[What you did with it]"

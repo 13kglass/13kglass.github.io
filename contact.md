@@ -7,5 +7,5 @@ permalink: /contact/
 # Contact
 
 - **Email:** kaitlin.glass@temple.edu
-- **LinkedIn:** (https://www.linkedin.com/in/kaitlin-glass-eit-879285239/)
+- **LinkedIn:** https://www.linkedin.com/in/kaitlin-glass-eit-879285239/
 </div>

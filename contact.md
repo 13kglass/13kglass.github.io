@@ -6,6 +6,6 @@ permalink: /contact/
 <div class="prose" markdown="1">
 # Contact
 
-- **Email:** [your email]
-- **LinkedIn:** [your LinkedIn URL]
+- **Email:** kaitlin.glass@temple.edu
+- **LinkedIn:** (https://www.linkedin.com/in/kaitlin-glass-eit-879285239/)
 </div>

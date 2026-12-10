@@ -5,7 +5,7 @@
 
 - id: map-1
   title: "Pennsylvania Election Map by County"
-  image: /assets/maps/map1.png
+  image: /maps/map1.png
   alt: "Map of Pennsylvania counties shaded red and blue by 2020 presidential election results, with neutral counties in gray"
   caption: "2020 Pennsylvania presidential election results by county"
   link: ""
@@ -30,7 +30,7 @@
 
 - id: map-2
   title: "High Risk Tap Water Flint, Michigan"
-  image: /assets/maps/map2.png
+  image: /maps/map2.png
   alt: "The map shows high risk drinking water in Flint, Michigan. High risk areas include areas within 0.3 miles of a Toxic Release Inventory Facility with water pollution over 10,000 tons, within 0.2 miles of water service lines made of lead, or within 0.2 miles of a river."
   caption: "Data provided by University of Michigan"
   link: ""
@@ -59,7 +59,7 @@
 
 - id: map-3
   title: "Supervisoral Districts in the Bottom 50% of Income Per Capita"
-  image: /assets/maps/map3.png
+  image: /maps/map3.png
   alt: "This map shows the supervisoral districts in the bottom 50% of income per capita that contain schools located in the city of Los Angeles that are within 0.5 kilometers of a methane producing landfill."
   caption: "Data provided by the city of Los Angeles."
   link: ""

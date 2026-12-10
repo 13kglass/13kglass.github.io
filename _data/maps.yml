@@ -37,6 +37,7 @@
   story: >-
     University of Michigan provided data related to water toxicity in Flint, Michigan.
     It is important to note what areas could experience high risk exposure to polluted water sources.
+    High risk areas were defined as land within 0.3 miles of a Toxic Release Inventory facility releasing over 10,000 tons of water pollution, within 0.2 miles of lead service lines, or within 0.2 miles of a river.
     This map visually shows the impacted areas and can inform people that live in those high risk areas.
   tools:
     - name: "Buffers"
@@ -71,8 +72,8 @@
     - name: "Select by Attribute"
       detail: "Filtering district schools to those with over 1,200 students"
     - name: "Select by Location"
-      detail: "Filtering that set of schools, saved as a new layer, to those within 0.1 mile of the bike network"
+      detail: "Filtering that set of schools, saved as a new layer, to those within 0.5 kilometers of a methane producing landfill"
     - name: "Accessing and Displaying Geographic Data"
-      detail: "Adding and symbolizing school and bike network data layers"
+      detail: "Adding and symbolizing methane producing landfills"
     - name: "Creating a Layout and Exporting a Map"
       detail: "Designing the final map layout and exporting it for sharing"

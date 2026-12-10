@@ -65,4 +65,3 @@
       detail: "[What you did with it]"
     - name: "[Tool or skill]"
       detail: "[What you did with it]"
-

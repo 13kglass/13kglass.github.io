@@ -70,7 +70,7 @@
     With this data, the community affected by these landfills can reach out to their district supervisor to voice their concerns.
   tools:
     - name: "Select by Attribute"
-      detail: "Filtering district schools to those with over 1,200 students"
+      detail: "Selecting supervisoral districts in the bottom 50% of income per capita"
     - name: "Select by Location"
       detail: "Filtering that set of schools, saved as a new layer, to those within 0.5 kilometers of a methane producing landfill"
     - name: "Accessing and Displaying Geographic Data"

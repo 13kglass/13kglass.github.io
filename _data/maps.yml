@@ -1,9 +1,6 @@
 # ------------------------------------------------------------------
-# YOUR 3 BEST MAPS — edit only this file to update the Projects page.
-# 1) Upload each map image to assets/maps/ (PNG or JPG, ~2000px wide).
-# 2) Replace every [bracketed placeholder] below.
-# Story = 4-6 sentences: setting -> problem -> what you mapped/analyzed
-#         -> what the map revealed -> who used it / what it changed.
+# YOUR 3 BEST MAPS - edit only this file to update the Projects page.
+# Keep the spacing exactly as shown (spaces only, no tabs).
 # ------------------------------------------------------------------
 
 - id: map-1
@@ -11,14 +8,14 @@
   image: /assets/maps/map1.png
   alt: "Map of Pennsylvania counties shaded red and blue by 2020 presidential election results, with neutral counties in gray"
   caption: "2020 Pennsylvania presidential election results by county"
-  link: ""          # optional: link to an interactive version (ArcGIS Online, StoryMap)
+  link: ""
   story: >-
-   This map portrays votes by county for the 2020 election in Pennsylvania.
+    This map portrays votes by county for the 2020 election in Pennsylvania.
     You can easily see which county swayed in which direction and how far by the hues of red or blue.
-    The neutral counties were identified in gray. 
+    The neutral counties were identified in gray.
     This information can be used to see historic voting data and make future voting predictions.
   tools:
-   - name: "Table join"
+    - name: "Table join"
       detail: "Joining tables by a field"
     - name: "Data export"
       detail: "Exporting features to a new layer"
@@ -31,7 +28,6 @@
     - name: "Spatial relationships"
       detail: "Mapping real 2020 county vote results to show how voting patterns relate to geography, revealing regional divides that can be tracked and compared in future elections"
 
-
 - id: map-2
   title: "High Risk Tap Water Flint, Michigan"
   image: /assets/maps/map2.png
@@ -39,9 +35,9 @@
   caption: "Data provided by University of Michigan"
   link: ""
   story: >-
-    University of Michigan provided data related to water toxicity in Flint, Michigan. 
-     It is important to note what areas could experience high risk exposure to polluted water sources. 
-     This map visually shows the impacted areas and can inform people that live in those high risk areas.
+    University of Michigan provided data related to water toxicity in Flint, Michigan.
+    It is important to note what areas could experience high risk exposure to polluted water sources.
+    This map visually shows the impacted areas and can inform people that live in those high risk areas.
   tools:
     - name: "Buffers"
       detail: "Creating zones at set distances around features"
@@ -67,11 +63,11 @@
   caption: "Data provided by the city of Los Angeles."
   link: ""
   story: >-
-    This map focuses on schools located within 0.5 kilometers of a methane producing landfill in the city of Los Angeles. 
-     This map is a visual representation of those schools and the districts that are in the bottom 50% of income per capita.
-     This map shows the supervisoral district (District 1) that includes these schools within 0.5 km of a methane producing landfill.
-     With this data, the community affected by these landfills can reach out to their district supervisor to voice their concerns.
- tools:
+    This map focuses on schools located within 0.5 kilometers of a methane producing landfill in the city of Los Angeles.
+    This map is a visual representation of those schools and the districts that are in the bottom 50% of income per capita.
+    This map shows the supervisoral district (District 1) that includes these schools within 0.5 km of a methane producing landfill.
+    With this data, the community affected by these landfills can reach out to their district supervisor to voice their concerns.
+  tools:
     - name: "Select by Attribute"
       detail: "Filtering district schools to those with over 1,200 students"
     - name: "Select by Location"

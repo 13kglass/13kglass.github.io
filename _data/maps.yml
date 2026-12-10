@@ -9,53 +9,74 @@
 - id: map-1
   title: "Pennsylvania Election Map by County"
   image: /assets/maps/map1.png
-  alt: "The map shows election data by county based on percentage of democratic or republican votes."
-  caption: "Election data obtained from PA Counties Votiting Information."
+  alt: "Map of Pennsylvania counties shaded red and blue by 2020 presidential election results, with neutral counties in gray"
+  caption: "2020 Pennsylvania presidential election results by county"
   link: ""          # optional: link to an interactive version (ArcGIS Online, StoryMap)
   story: >-
-    [Sentence 1 — Setting: where and what the project was.]
-    [Sentence 2 — Problem: the question or decision that needed answering.]
-    [Sentence 3 — Approach: the data you brought together and how you analyzed it.]
-    [Sentence 4 — Finding: what the map revealed.]
-    [Sentence 5 — Impact: how it was used, and whether it solved or partially solved the problem.]
+   This map portrays votes by county for the 2020 election in Pennsylvania.
+    You can easily see which county swayed in which direction and how far by the hues of red or blue.
+    The neutral counties were identified in gray. 
+    This information can be used to see historic voting data and make future voting predictions.
   tools:
-    - name: "[Tool, e.g., ArcGIS Pro]"
-      detail: "[What you did with it, e.g., buffer and overlay analysis]"
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
+   - name: "Table join"
+      detail: "Joining tables by a field"
+    - name: "Data export"
+      detail: "Exporting features to a new layer"
+    - name: "Sorting"
+      detail: "Ascending and descending"
+    - name: "Summarizing"
+      detail: "Taking data and summarizing it by a statistical analysis"
+    - name: "Creating new fields"
+      detail: "Adding new fields to an attribute table"
+    - name: "Spatial relationships"
+      detail: "Mapping real 2020 county vote results to show how voting patterns relate to geography, revealing regional divides that can be tracked and compared in future elections"
+
 
 - id: map-2
   title: "High Risk Tap Water Flint, Michigan"
   image: /assets/maps/map2.png
   alt: "The map shows high risk drinking water in Flint, Michigan. High risk areas include areas within 0.3 miles of a Toxic Release Inventory Facility with water pollution over 10,000 tons, within 0.2 miles of water service lines made of lead, or within 0.2 miles of a river."
-  caption: "[Data sources · Year]"
+  caption: "Data provided by University of Michigan"
   link: ""
   story: >-
-    [Sentence 1 — Setting.] [Sentence 2 — Problem.] [Sentence 3 — Approach.]
-    [Sentence 4 — Finding.] [Sentence 5 — Impact.]
+    University of Michigan provided data related to water toxicity in Flint, Michigan. 
+     It is important to note what areas could experience high risk exposure to polluted water sources. 
+     This map visually shows the impacted areas and can inform people that live in those high risk areas.
   tools:
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
+    - name: "Buffers"
+      detail: "Creating zones at set distances around features"
+    - name: "Multipart to Singlepart"
+      detail: "Splitting multipart features into separate individual features"
+    - name: "Dissolve"
+      detail: "Merging features that share an attribute into single features"
+    - name: "Spatial Join"
+      detail: "Transferring attributes between layers based on location"
+    - name: "Clip"
+      detail: "Cutting features to the boundary of a study area"
+    - name: "Erase"
+      detail: "Removing the areas of features that overlap another layer"
+    - name: "Intersect"
+      detail: "Keeping only the areas where layers overlap"
+    - name: "Union"
+      detail: "Combining layers while keeping all areas and attributes from each"
 
 - id: map-3
   title: "Supervisoral Districts in the Bottom 50% of Income Per Capita"
   image: /assets/maps/map3.png
-  alt: "This map shows the supervisoral districts in the bottom 50% of income per capita that contain schools located in the city of Los Angeles that are wihtin 0.5 kilometers of a methane producing landfill."
-  caption: "Data was provided by the city of Los Angeles."
+  alt: "This map shows the supervisoral districts in the bottom 50% of income per capita that contain schools located in the city of Los Angeles that are within 0.5 kilometers of a methane producing landfill."
+  caption: "Data provided by the city of Los Angeles."
   link: ""
   story: >-
-    [Sentence 1 — Setting.] [Sentence 2 — Problem.] [Sentence 3 — Approach.]
-    [Sentence 4 — Finding.] [Sentence 5 — Impact.]
-  tools:
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
+    This map focuses on schools located within 0.5 kilometers of a methane producing landfill in the city of Los Angeles. 
+     This map is a visual representation of those schools and the districts that are in the bottom 50% of income per capita.
+     This map shows the supervisoral district (District 1) that includes these schools within 0.5 km of a methane producing landfill.
+     With this data, the community affected by these landfills can reach out to their district supervisor to voice their concerns.
+ tools:
+    - name: "Select by Attribute"
+      detail: "Filtering district schools to those with over 1,200 students"
+    - name: "Select by Location"
+      detail: "Filtering that set of schools, saved as a new layer, to those within 0.1 mile of the bike network"
+    - name: "Accessing and Displaying Geographic Data"
+      detail: "Adding and symbolizing school and bike network data layers"
+    - name: "Creating a Layout and Exporting a Map"
+      detail: "Designing the final map layout and exporting it for sharing"

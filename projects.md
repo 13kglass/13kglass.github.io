@@ -39,5 +39,3 @@ permalink: /projects/
   </div>
 </article>
 {% endfor %}
-    - name: "[Tool or skill]"
-      detail: "[What you did with it]"
